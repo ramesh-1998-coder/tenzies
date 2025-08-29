@@ -1,0 +1,46 @@
+.app-component {
+    width: 400px;
+    height: 400px;
+    background-color: #0B2434;
+    display: flex;              /* make it a flex container */
+    justify-content: center;    /* center horizontally */
+    align-items: center;        /* center vertically */
+    margin: auto;               /* center this box in body if body is flex/grid */
+
+}
+
+.main {
+    width: 320px;
+    height: 320px;
+    border-radius: 10px;
+    background-color: #f5f5f5;
+    justify-content: center;
+    align-items: center;
+    padding: 10px;
+}
+.para{
+    padding: 5px;
+}
+
+.dice-container{
+    display: grid;
+    grid-template: auto auto / repeat(5, 1fr);
+    gap: 20px;
+}
+
+.roll-button{
+    width: 120px;
+    height: 40px;
+    margin: 20px;
+    background-color: blue;
+    border-radius: 10px;
+    color: white;
+    font-size: 1.2rem;
+}
+
+.roll-button:focus{
+    outline: none;
+}
+.roll-button:active{
+    box-shadow: inset 5px 5px 10px -3px rgba(0,0,0,0.7);
+}
